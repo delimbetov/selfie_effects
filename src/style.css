@@ -1,0 +1,128 @@
+:root {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  color: #e6ebf2;
+  background: radial-gradient(circle at 0% 0%, #18304c 0%, #06080d 60%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.app-shell {
+  width: min(1040px, 100vw);
+  padding: 1rem;
+}
+
+.surface {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  background: rgba(8, 14, 24, 0.8);
+  border: 1px solid rgba(120, 150, 190, 0.28);
+}
+
+.hud h1 {
+  margin: 0;
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.meta,
+.status,
+.fps,
+.error-copy,
+.eyebrow {
+  margin: 0;
+}
+
+.meta {
+  color: #93abc7;
+}
+
+.status {
+  color: #e9d8a6;
+}
+
+.effect-picker-label {
+  color: #93abc7;
+  font-size: 0.9rem;
+}
+
+.effect-picker {
+  border: 1px solid rgba(120, 150, 190, 0.35);
+  background: rgba(18, 30, 48, 0.82);
+  color: #dfe8f4;
+  border-radius: 0.45rem;
+  padding: 0.3rem 0.45rem;
+}
+
+.fps {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.debug-toggle {
+  border: 1px solid rgba(120, 150, 190, 0.35);
+  background: rgba(18, 30, 48, 0.82);
+  color: #dfe8f4;
+  border-radius: 0.45rem;
+  padding: 0.35rem 0.55rem;
+  cursor: pointer;
+}
+
+.output {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(120, 150, 190, 0.28);
+  background: #000;
+}
+
+.error-panel {
+  padding: 1.4rem;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(214, 102, 88, 0.48);
+  background: rgba(28, 10, 10, 0.7);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #f4bc8a;
+}
+
+@media (max-width: 740px) {
+  .app-shell {
+    padding: 0.5rem;
+  }
+
+  .hud {
+    gap: 0.35rem 0.6rem;
+  }
+
+  .fps {
+    margin-left: 0;
+  }
+}
